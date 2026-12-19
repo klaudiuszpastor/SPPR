@@ -1,0 +1,2 @@
+# Own packages, one line per package:
+# source "$BR2_EXTERNAL_spprOS_PATH/package/<name>/Config.in"
